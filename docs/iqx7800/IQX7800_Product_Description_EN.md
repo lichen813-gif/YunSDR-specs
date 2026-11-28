@@ -208,6 +208,16 @@ Typical device values are linearly interpolated between published frequency poin
 
 Separate-port RX equivalent gain and the −2 dBFS input reference use the gain setting and reference plane of the original single-tone test.
 
+**Converting RX input power to digital level**
+
+At the same center frequency, RX port, gain setting, and digital scaling, use a measured single-tone input power $P_\mathrm{ref}$ (dBm) and its digital fundamental level $L_\mathrm{ref}$ (dBFS) as the reference. Within the linear region of the receive chain, a 1 dB change in input power changes the digital fundamental level by about 1 dB. For input power $P_\mathrm{in}$, estimate the digital fundamental level $L_\mathrm{out}$ as follows.
+
+$$
+L_\mathrm{out}\approx L_\mathrm{ref}+(P_\mathrm{in}-P_\mathrm{ref})
+$$
+
+At **3.5 GHz**, an input of **−27 dBm** at the original test reference plane gave a digital fundamental level of **−6.19 dBFS**. With the same settings, **−30 dBm** corresponds to about **−9.19 dBFS**, and reaching **−2 dBFS** requires about **−22.81 dBm**. Use the reference data for the corresponding center frequency.
+
 ![Nominal front-end gain, equivalent gain, and RX input for −2 dBFS.](assets/rf-link-rx-gain-en.png)
 
 *Figure 11. Nominal front-end gain, equivalent gain, and RX input for −2 dBFS.*
