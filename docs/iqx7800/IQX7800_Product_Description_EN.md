@@ -8,22 +8,22 @@ The wideband implementation configures the main ADRV9026 transmit and receive I/
 
 ![Angled photograph of the IQX7800 board without its enclosure](assets/board-hero-transparent.png)
 
-*Figure 1. IQX7800 board before enclosure assembly.* [Shielding enclosure assembly render](assets/board-with-enclosure.png)
+*Figure 1. Photograph of the IQX7800 board.* [Shielding enclosure assembly render](assets/board-with-enclosure.png)
 
 ## 1 Key Specifications
 
 | Item | Specification and conditions |
 | --- | --- |
-| FPGA | 2 × AMD Artix UltraScale+ XCAU15P. The FPGA projects target the FFVB676 package and −2I grade. |
+| FPGA | 2 × AMD Artix UltraScale+ XCAU15P-FFVB676−2I. |
 | RF transceiver | 2 × ADRV9026. The card brings out two transmit and two main receive paths per transceiver for a total of 4T4R. |
 | RF connectors | 4 × TRX and 4 × RX, all 50 Ω SMA. RF switches support shared-port TDD and separate transmit and receive ports. |
 | Center frequencies | The two TX channels of each device share one TX LO, and its two RX channels share one RX LO. Each ADRV9026 can tune independently of the other. |
-| RF test coverage | Rev1.1 tests cover 12 discrete center frequencies from 0.5 to 6.0 GHz for TX and 12 from 0.5 to 5.8 GHz for main RX. |
+| RF test coverage | TX and main RX each cover 12 discrete center frequencies from 0.5 to 6 GHz. |
 | Wideband mode | The main TX/RX complex I/Q interfaces at the ADRV9026 run at 491.52 MS/s in this configuration. Figure 6 shows the in-band TX response. Section 6.3 lists the flatness results and test conditions. |
 | Host interface | PCIe ×16 mechanical edge connector. The two FPGA projects each configure a PCIe 4.0 ×4 XDMA endpoint, on slot lanes 0–3 and 4–7 respectively. Host lane bifurcation is required to enumerate both devices. |
 | Clocking and timing | LMK04828 distributes device clocks and SYSREF to the two radio chains. Onboard GPS provides PPS. The board also has one clock/PPS cascade input and three outputs. |
 | Board management | STM32F429 initializes the clock and both RF transceivers and controls calibration. Each FPGA has its own configuration flash. |
-| PCB outline | **208.00 mm long × 111.15 mm high**, from the Rev1.1 fabrication DXF. The full-height bracket occupies one slot. Allow clearance for the heatsink and cables. |
+| PCB outline | **208.00 mm long × 111.15 mm high**. The full-height bracket occupies one slot. Allow clearance for the heatsink and cables. |
 | Power and cooling | The PCIe edge connector and onboard auxiliary terminal connect to the 12 V rail. The mechanical design includes an aluminum heatsink, and the board has a fan connector. |
 
 The ADRV9026 device is specified for center frequencies from 75 MHz to 6 GHz. Section 6 identifies the board-level test frequencies and conditions.
@@ -51,7 +51,7 @@ The ADRV9026 device is specified for center frequencies from 75 MHz to 6 GHz. Se
 
 ![Exploded view showing the host lid, enclosed IQX7800 card, and PCIe slot](assets/chassis-exploded.png)
 
-*Figure 4. Exploded host installation. The card comes from the IQX7800 assembly model. The host is illustrative. Blue arrows indicate the PCIe slot.*
+*Figure 4. Exploded host installation. The host is illustrative. Blue arrows indicate the PCIe slot.*
 
 1. Select a mechanical PCIe ×16 slot that accommodates a 208 mm full-height card. Verify that the host can split the first eight slot lanes into two ×4 endpoints. BIOS settings and lane mapping depend on the platform.
 2. Power off the host, install the card and secure its bracket. Fit the heatsink and fan for the installed configuration. Allow for airflow, adjacent-slot clearance, and RF cable bends. Connect auxiliary 12 V power according to the system power configuration.
@@ -78,19 +78,17 @@ On transmit, host I/Q enters the selected FPGA through PCIe DMA and passes over 
 | Reference clock | LMK04828 supplies device clocks, reference clocks, and SYSREF to the two ADRV9026 and FPGA chains. The wideband profile uses a 122.88 MHz ADRV9026 device clock. MCU firmware includes a 122.88 MHz external cascade option and a 10 MHz onboard reference fallback. Verify the onboard reference frequency for the installed assembly. |
 | Timing and synchronization | Onboard GPS PPS and cascaded PPS are available to the FPGA. The shared reference and SYSREF support synchronization across both devices. Latency, relative phase, and restart repeatability depend on firmware, startup conditions, and calibration. |
 | ADRV9026 sample rate | The MCU wideband profile sets main TX input and main RX output to 491.52 MS/s complex I/Q. The FPGA-to-host stream rate depends on the loaded firmware, sample-rate configuration, and data format. |
-| Approximately 400 MHz transmit spectrum | At a 3.5 GHz center frequency with 10 dB TX attenuation in the file label, the measured trace shows a waveform approximately 400 MHz wide, from about 3.3 to 3.7 GHz. |
-| Main RX wideband profile | The MCU main-RX profile sets the RF bandwidth parameter to 300 MHz. At each of 12 test centers from 0.5 to 5.8 GHz, the archive records responses at −150, −50, +50, and +150 MHz. |
-| Device data sheet specifications | ADI lists 200 MHz for main RX, 200 MHz for TX large-signal bandwidth, 450 MHz for TX synthesis bandwidth, and 450 MHz for observation RX (ORx). Figure 6 shows the IQX7800 in-band TX response. Figure 8 gives EVM for a single-carrier NR test. |
+| Approximately 400 MHz transmit spectrum | At a 3.5 GHz center frequency with 10 dB TX attenuation, the measured trace shows a waveform approximately 400 MHz wide, from about 3.3 to 3.7 GHz. |
 
 ![In-band TX response at a 3.5 GHz center with a −1 to +1 dB vertical scale](assets/tx-wideband-spectrum-en.png)
 
-*Figure 6. In-band TX response at 3.5 GHz and 10 dB TX attenuation. The figure shows the contiguous central portion within −1 to +1 dB. The complete test record places the spectrum edges near offsets of −200 and +200 MHz, giving the approximately 400 MHz span.*
+*Figure 6. In-band TX response at 3.5 GHz and 10 dB TX attenuation. The figure shows the contiguous central portion within −1 to +1 dB.*
 
 At 16 bits I + 16 bits Q per complex sample, 491.52 MS/s gives **1.966 GB/s** of payload per channel and direction, **3.932 GB/s** for two channels per device, and **7.864 GB/s** across four channels per direction. These are full-rate I/Q payload calculations. Sustained board-to-host throughput depends on the negotiated PCIe links, DMA, driver, application buffers, and active channel count.
 
 ## 6 Rev1.1 RF Tests
 
-The TX tests cover 12 center frequencies from **0.5 to 6.0 GHz** and the main RX tests cover 12 from **0.5 to 5.8 GHz**.
+The TX and main RX tests each cover 12 center frequencies from **0.5 to 6 GHz**.
 
 ### 6.1 TX Single-Tone Level and 5G NR EVM
 
