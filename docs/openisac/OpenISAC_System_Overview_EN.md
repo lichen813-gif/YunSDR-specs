@@ -2,6 +2,8 @@
 
 [Application Spotlight](README.md) · [中文](OpenISAC_System_Overview_CN.md) · [YunSDR Product Documentation](../../README.md)
 
+[Watch the OpenISAC field demo on YouTube](https://www.youtube.com/watch?v=PU_c7HmpIfE) · 4:09 · English narration with Chinese and English subtitles
+
 ## System overview
 
 OpenISAC carries video and probes the environment with a shared OFDM waveform. The demonstration uses two YunSDR units. The base station (BS) transmits the downlink and processes echoes locally. The user equipment (UE) receives the downlink through an omnidirectional antenna and reconstructs the video for display.

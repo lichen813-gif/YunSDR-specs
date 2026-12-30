@@ -4,6 +4,7 @@
 
 - [中文系统介绍](OpenISAC_System_Overview_CN.md)
 - [English System Overview](OpenISAC_System_Overview_EN.md)
+- [观看 OpenISAC 介绍视频 / Watch OpenISAC on YouTube](https://www.youtube.com/watch?v=PU_c7HmpIfE) · 4:09 · 英文旁白，中英双语字幕 / English narration with Chinese and English subtitles
 
 ![路侧基站与天线实物 / Roadside base station and antennas](assets/field-setup.png)
 

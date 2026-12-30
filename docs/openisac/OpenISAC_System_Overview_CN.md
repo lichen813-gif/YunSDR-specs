@@ -2,6 +2,8 @@
 
 [应用专题](README.md) · [English](OpenISAC_System_Overview_EN.md) · [YunSDR 产品资料](../../README.md)
 
+[在 YouTube 观看 OpenISAC 介绍视频](https://www.youtube.com/watch?v=PU_c7HmpIfE) · 4:09 · 英文旁白，中英双语字幕
+
 ## 系统概览
 
 　　OpenISAC 在同一套 OFDM 波形上承载无线视频并观测环境回波。演示由两台 YunSDR 组成。基站（BS）发送下行视频，在本地接收并处理回波。用户终端（UE）经全向天线接收下行信号，恢复视频并显示。
