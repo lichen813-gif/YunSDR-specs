@@ -1,6 +1,6 @@
 # YunSDR Y390 产品介绍
 
-V1.4 · [产品资料首页](../../README.md) · [English](Y390_Product_Description_EN.md) · [中文版 PDF](Y390_Product_Description_CN.pdf) · [射频测试数据（CSV）](Y390_RF_Rev13.csv)
+V1.4 · [产品资料首页](../../README.md) · [English](Y390_Product_Description_EN.md) · [中文版 PDF](Y390_Product_Description_CN.pdf) · [英文介绍视频（MP4，02:41）](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/y390/video/YunSDR_Y390_Product_Overview_EN.mp4) · [射频测试数据（CSV）](Y390_RF_Rev13.csv)
 
 ## 01 双通道软件无线电
 

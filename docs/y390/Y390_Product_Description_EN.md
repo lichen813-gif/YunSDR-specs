@@ -1,6 +1,6 @@
 # YunSDR Y390 Product Guide
 
-V1.4 · [All products](../../README.md) · [中文](Y390_Product_Description_CN.md) · [English PDF](Y390_Product_Description_EN.pdf) · [RF measurements (CSV)](Y390_RF_Rev13.csv)
+V1.4 · [All products](../../README.md) · [中文](Y390_Product_Description_CN.md) · [English PDF](Y390_Product_Description_EN.pdf) · [English video (MP4, 02:41)](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/y390/video/YunSDR_Y390_Product_Overview_EN.mp4) · [RF measurements (CSV)](Y390_RF_Rev13.csv)
 
 ## 01 Dual-channel software-defined radio
 

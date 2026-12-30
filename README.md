@@ -11,4 +11,5 @@
 - [Y780S 英文介绍视频 / Y780S Product Video (English)](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/y780s/video/YunSDR_Y780S_Product_Introduction_EN.mp4) · MP4 · 03:09
 - [Y390 产品介绍（中文）](docs/y390/Y390_Product_Description_CN.md)
 - [Y390 Product Description (English)](docs/y390/Y390_Product_Description_EN.md)
+- [Y390 英文介绍视频 / Y390 Product Video (English)](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/y390/video/YunSDR_Y390_Product_Overview_EN.mp4) · MP4 · 02:41
 - [libyunsdr 软件开发文档 / SDK & C API Guide](https://github.com/lichen813-gif/libyunsdr-docs)
