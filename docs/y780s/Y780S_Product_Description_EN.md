@@ -1,6 +1,6 @@
 # YunSDR Y780S Product Description
 
-[Documentation home](../../README.md) · [中文版](Y780S_Product_Description_CN.md) · [English PDF (14 pages)](YunSDR_Y780S_Product_Guide_EN.pdf)
+[Documentation home](../../README.md) · [中文版](Y780S_Product_Description_CN.md) · [English PDF (14 pages)](YunSDR_Y780S_Product_Guide_EN.pdf) · [English video (MP4, 03:09)](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/y780s/video/YunSDR_Y780S_Product_Introduction_EN.mp4)
 
 The Y780S is an eight-transmit, eight-receive software-defined radio with a **75 MHz to 6 GHz** tuning range and **200 MHz** signal bandwidth. Two ADRV9026 transceivers and an XCZU19EG support multichannel I/Q capture, waveform playback and array processing. Run experiments on a workstation or implement real-time baseband processing on the radio.
 

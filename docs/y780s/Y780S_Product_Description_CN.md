@@ -1,6 +1,6 @@
 # YunSDR Y780S 产品介绍
 
-[产品资料首页](../../README.md) · [English](Y780S_Product_Description_EN.md) · [中文版 PDF（14 页）](YunSDR_Y780S_Product_Guide_CN.pdf)
+[产品资料首页](../../README.md) · [English](Y780S_Product_Description_EN.md) · [中文版 PDF（14 页）](YunSDR_Y780S_Product_Guide_CN.pdf) · [英文介绍视频（MP4，03:09）](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/y780s/video/YunSDR_Y780S_Product_Introduction_EN.mp4)
 
 Y780S 是一款八发八收软件无线电平台，调谐范围为 **75 MHz 至 6 GHz**，信号带宽为 **200 MHz**。两片 ADRV9026 与 XCZU19EG 协同工作，可在工作站上采集多通道 I/Q、回放波形和验证阵列算法，也可在板端实现实时基带处理。
 
