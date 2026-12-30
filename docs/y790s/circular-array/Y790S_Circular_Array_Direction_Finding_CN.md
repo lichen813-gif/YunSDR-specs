@@ -2,6 +2,8 @@
 
 [专题首页](README.md) · [English](Y790S_Circular_Array_Direction_Finding_EN.md) · [Y790S 产品介绍](../Y790S_Product_Description_CN.md)
 
+[观看英文介绍视频（YouTube，4:25）](https://www.youtube.com/watch?v=_pOdVKgoUig) · 英文旁白，中英双语字幕
+
 　　本方案是一套地基分布式被动测向与定位系统。单站输出信号频谱、瀑布图及来波的方位角和俯仰角。多站运行时，总控结合测向结果、站点坐标和安装朝向，对目标辐射源进行三维定位，并在地图上显示估计位置。
 
 ## 硬件组成

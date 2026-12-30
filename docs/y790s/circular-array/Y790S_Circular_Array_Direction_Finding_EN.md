@@ -2,6 +2,8 @@
 
 [Topic Home](README.md) · [中文](Y790S_Circular_Array_Direction_Finding_CN.md) · [Y790S Product Description](../Y790S_Product_Description_EN.md)
 
+[Watch the English Video on YouTube (4:25)](https://www.youtube.com/watch?v=_pOdVKgoUig) · English narration, Chinese and English subtitles
+
 This distributed, ground-based system passively locates RF emitters. Each station displays the received spectrum and waterfall and estimates signal azimuth and elevation. In a multi-station deployment, the central application combines those bearings with surveyed station positions and installation orientations. It estimates the emitter's three-dimensional position and displays it on a map.
 
 ## Station Hardware

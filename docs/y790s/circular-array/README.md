@@ -4,6 +4,7 @@
 
 - [中文方案介绍](Y790S_Circular_Array_Direction_Finding_CN.md)
 - [English System Overview](Y790S_Circular_Array_Direction_Finding_EN.md)
+- [观看英文介绍视频 / Watch the English Video on YouTube](https://www.youtube.com/watch?v=_pOdVKgoUig) · 4:25 · 英文旁白，中英双语字幕 / English narration, Chinese and English subtitles
 - [Y790S 产品介绍](../Y790S_Product_Description_CN.md) · [Y790S Product Description](../Y790S_Product_Description_EN.md)
 
 ![外场架设的 Vivaldi 圆阵和采集机柜 / Vivaldi circular array and acquisition rack deployed in the field](assets/field-deployment.jpg)
