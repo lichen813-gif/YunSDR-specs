@@ -335,3 +335,4 @@ RX 前损耗采用前端低通典型插损加 0.5 dB（连接器、耦合和走�
 ## 应用案例
 
 - [Y790S 八通道圆阵测向与多站定位](circular-array/README.md)
+- [YunSDR Y790S 5G 开放式基站与可编程终端验证平台](ocudu-rdma/Y790S_5G_CN.md) · [英文演示视频 · 2:25](https://www.youtube.com/watch?v=LlCUiyVKJhg)

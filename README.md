@@ -22,6 +22,8 @@
 
 ## 应用专题 / Application Spotlights
 
+- [Y790S 开放式 5G 基站与可编程终端 / Open 5G Base Station and Programmable UE](docs/y790s/ocudu-rdma/README.md)
+  - [中文介绍](docs/y790s/ocudu-rdma/Y790S_5G_CN.md) · [English guide](docs/y790s/ocudu-rdma/Y790S_5G_EN.md) · [英文视频 / Watch on YouTube](https://www.youtube.com/watch?v=LlCUiyVKJhg) · 2:25
 - [Y790S 八通道圆阵测向与多站定位 / Y790S Circular Array Direction Finding and Multi-Station Localization](docs/y790s/circular-array/README.md)
 - [OpenISAC 通信感知一体化 / OpenISAC Integrated Sensing and Communications](docs/openisac/README.md)
   - [OpenISAC 介绍视频 / Watch OpenISAC on YouTube](https://www.youtube.com/watch?v=PU_c7HmpIfE) · 4:09 · 英文旁白，中英双语字幕 / English narration with Chinese and English subtitles

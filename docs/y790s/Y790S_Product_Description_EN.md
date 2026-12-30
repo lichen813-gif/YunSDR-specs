@@ -335,3 +335,4 @@ Divide the ADC converter sample rate by the effective RX decimation factor to ob
 ## Application Examples
 
 - [Y790S Circular Array Direction Finding and Multi-Station Localization](circular-array/README.md)
+- [YunSDR Y790S Open 5G Base Station and Programmable UE Test Platform](ocudu-rdma/Y790S_5G_EN.md) · [Watch on YouTube · 2:25](https://www.youtube.com/watch?v=LlCUiyVKJhg)
