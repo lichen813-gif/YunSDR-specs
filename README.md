@@ -28,4 +28,6 @@
 
 - [libyunsdr 软件开发文档 / SDK & C API Guide](https://github.com/lichen813-gif/libyunsdr-docs)
 - [libyunsdr SDK 英文介绍 / SDK overview on YouTube](https://www.youtube.com/watch?v=L3sH3_99jZ8) · 02:31 · 英文讲解，中英字幕 / English audio, Chinese and English subtitles
+- [YunSDR Studio 软件介绍（中文）](docs/yunsdr-studio/YunSDR_Studio_Overview_CN.md)
+- [YunSDR Studio Software Overview (English)](docs/yunsdr-studio/YunSDR_Studio_Overview_EN.md)
 - [YunSDR Studio 0.16.24 操作演示 / Studio walkthrough on YouTube](https://www.youtube.com/watch?v=WINtKmoUqNg) · 05:24 · 中文讲解，中英字幕 / Mandarin audio, Chinese and English subtitles
