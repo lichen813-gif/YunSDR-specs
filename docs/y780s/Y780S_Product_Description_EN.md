@@ -114,7 +114,15 @@ The Gen4 cross-loopback test used phase-stable cables between transceivers at 1 
 
 ![Mean phase offsets relative to channel 1 at 3 GHz](assets/y780s-phase.png)
 
-## 8. Case study · Circular array direction finding
+## 8. Package contents
+
+![Y780S, FX200, test antennas, optical cable, leads and power accessories](assets/y780s-kit-en.png)
+
+Supplied accessories depend on the order. See the [product specifications](https://www.yunsdr.com/resource-center/Y780s/specification) and [quick start](https://www.yunsdr.com/resource-center/Y780s/quick-start).
+
+## 9. Application Examples
+
+### Circular array direction finding and two-station positioning
 
 Each station captures eight synchronized I/Q streams through a circular Vivaldi array and a filter bank. Station software corrects amplitude and phase offsets before estimating azimuth and elevation with MUSIC. The controller uses the two station positions and antenna orientations to calculate the three-dimensional source position.
 
@@ -127,7 +135,7 @@ The field trial used **2.45 GHz and 10 MHz bandwidth**. The errors describe the 
 | ≈ 100 m | 15 m | 7 | 3.29 m |
 | ≈ 1 km | 280 m | 6 | 31.82 m |
 
-### Anechoic chamber calibration
+#### Anechoic chamber calibration
 
 ![Reference horn, 6 m separation and azimuth turntable](assets/y780s-chamber-en.png)
 
@@ -135,8 +143,16 @@ Three arrays were measured at 1176, 1227, 1575, 2450 and 5800 MHz. A reference h
 
 Separate boresight and two-dimensional calibration files are available for **2.45 GHz and 5.8 GHz**. At 5.8 GHz, array 01 uses channel 1 as the phase reference. Channel 4 has an amplitude coefficient of 0.97 and a phase correction of 123.78°. Positioning accuracy at 5.8 GHz requires a separate field test.
 
-## 9. Package contents
+### Multichannel OFDM channel sounding
 
-![Y780S, FX200, test antennas, optical cable, leads and power accessories](assets/y780s-kit-en.png)
+Transmit known OFDM pilots from one antenna and capture eight receive channels simultaneously. Estimate each subcarrier’s channel response in MATLAB or Python. Compare constellations and EVM for a single antenna, equal-gain combining and maximal-ratio combining using the same samples to keep channel conditions identical.
 
-Supplied accessories depend on the order. See the [product specifications](https://www.yunsdr.com/resource-center/Y780s/specification) and [quick start](https://www.yunsdr.com/resource-center/Y780s/quick-start).
+![OFDM pilot capture and comparison of combining algorithms](assets/y780s-ofdm-en.png)
+
+### Capture and replay of transient signals
+
+Keep multichannel I/Q in a circular buffer on the host. When the signal power crosses the threshold, save samples from before and after the trigger. Record channel order, sample rate, center frequency, gain and timestamps.
+
+![Illustrative power trigger and sample windows before and after the event](assets/y780s-capture-en.png)
+
+Run both receiver algorithms on the saved samples and compare frame timing, frequency offset estimates and demodulated data. For a hardware test, replay the waveform over an attenuated cable, calibrate the input level with a reference signal and check whether the event recurs.
