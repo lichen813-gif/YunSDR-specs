@@ -17,9 +17,8 @@
 - [Y390 产品介绍（中文）](docs/y390/Y390_Product_Description_CN.md)
 - [Y390 Product Description (English)](docs/y390/Y390_Product_Description_EN.md)
 - [Y390 英文介绍视频 / Watch Y390 on YouTube (English)](https://www.youtube.com/watch?v=QI48Z5fxQB8) · 02:42
-- [FX900 通用异构加速卡产品介绍（中文）](docs/fx900/FX900_Product_Description_CN.md)
 - [FX900 Heterogeneous Accelerator Card (English)](docs/fx900/FX900_Product_Description_EN.md)
-- [FX900 英文介绍视频 / FX900 Product Video (English)](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/fx900/video/FX900_Introduction_EN.mp4) · MP4 · 03:11 · [章节 / Chapters](docs/fx900/README.md)
+- [FX900 Product Video (English)](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/fx900/video/FX900_Introduction_EN.mp4) · 03:11 · [Chapters](docs/fx900/README.md)
 
 ## 软件与开发工具 / Software and SDK
 

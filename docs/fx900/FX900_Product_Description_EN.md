@@ -1,6 +1,6 @@
 # FX900 Heterogeneous Accelerator Card
 
-[Documentation home](../../README.md) · [中文版](FX900_Product_Description_CN.md) · [English PDF (8 pages)](FX900_Product_Description_EN.pdf) · [English video (03:11)](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/fx900/video/FX900_Introduction_EN.mp4)
+[Documentation home](../../README.md) · [English PDF (8 pages)](FX900_Product_Description_EN.pdf) · [English video (MP4, 03:11)](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/fx900/video/FX900_Introduction_EN.mp4)
 
 The FX900 is a general-purpose PCIe accelerator card based on the AMD Versal AI Core VC1902. It combines Arm processors, programmable logic and 400 AI Engine tiles on a single chip. Developers can divide work among these resources for image recognition, equipment monitoring, scientific computing and multichannel signal processing.
 
@@ -129,7 +129,7 @@ In medical imaging research, a segmentation model labels individual voxels. AMD�
 
 ### Finding similar operating conditions
 
-*English video · 01:04*
+*English video · 01:03*
 
 Normalize temperature and vibration amplitude, then use K-means to group similar readings. Select a few representative samples from each cluster and compare them with the equipment logs.
 
@@ -141,7 +141,7 @@ Start with three centers. Assign each point to its nearest center, then recomput
 
 ### Processing a million records in batches
 
-*English video · 01:29*
+*English video · 01:28*
 
 Researchers at Politecnico di Milano used programmable logic to move data and AI Engines to run vectorized K-means on the VCK5000. On the FX900, the host could transfer the next batch while the card processes the current one.
 
@@ -177,7 +177,7 @@ The same field can appear brighter in one spectral band than in another. Researc
 
 ### Selecting events from a detector stream
 
-*English video · 02:03*
+*English video · 02:02*
 
 A VCK190 demonstrator for the Belle II experiment used a dynamic graph neural network to select events. To evaluate a similar design, replay labeled events, examine which ones the model retains and measure the longest decision time.
 
@@ -189,7 +189,7 @@ A VCK190 demonstrator for the Belle II experiment used a dynamic graph neural ne
 
 ### Steering an antenna array
 
-*English video · 02:13*
+*English video · 02:12*
 
 Multiply each channel by a complex weight and add the results to strengthen the response in one direction. AMD’s VCK190 beamforming tutorial arranges the weights in matrices, uses AI Engines for uplink and downlink processing and checks the output against reference data.
 
