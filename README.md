@@ -23,6 +23,7 @@
 ## 应用专题 / Application Spotlights
 
 - [Y790S 八通道圆阵测向与多站定位 / Y790S Circular Array Direction Finding and Multi-Station Localization](docs/y790s/circular-array/README.md)
+- [OpenISAC 通信感知一体化 / OpenISAC Integrated Sensing and Communications](docs/openisac/README.md)
 
 ## 软件与开发工具 / Software and SDK
 
