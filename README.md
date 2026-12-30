@@ -14,6 +14,8 @@
 - [Y780S 产品介绍（中文）](docs/y780s/Y780S_Product_Description_CN.md)
 - [Y780S Product Description (English)](docs/y780s/Y780S_Product_Description_EN.md)
 - [Y780S 英文介绍视频 / Watch Y780S on YouTube (English)](https://www.youtube.com/watch?v=ObSMFavFtWg) · 03:10
+- [Y590neo 产品介绍（中文）](docs/y590neo/Y590neo_Product_Description_CN.md)
+- [Y590neo Product Description (English)](docs/y590neo/Y590neo_Product_Description_EN.md)
 - [Y390 产品介绍（中文）](docs/y390/Y390_Product_Description_CN.md)
 - [Y390 Product Description (English)](docs/y390/Y390_Product_Description_EN.md)
 - [Y390 英文介绍视频 / Watch Y390 on YouTube (English)](https://www.youtube.com/watch?v=QI48Z5fxQB8) · 02:42
