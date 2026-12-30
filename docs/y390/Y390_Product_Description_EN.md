@@ -1,6 +1,6 @@
 # YunSDR Y390 Product Guide
 
-V1.3 · [All products](../../README.md) · [中文](Y390_Product_Description_CN.md) · [English PDF](Y390_Product_Description_EN.pdf) · [RF measurements (CSV)](Y390_RF_Rev13.csv)
+V1.4 · [All products](../../README.md) · [中文](Y390_Product_Description_CN.md) · [English PDF](Y390_Product_Description_EN.pdf) · [RF measurements (CSV)](Y390_RF_Rev13.csv)
 
 ## 01 Dual-channel software-defined radio
 
@@ -16,9 +16,9 @@ The Y390 lets radio engineers capture two channels of I/Q data on the device or 
 
 - [Specifications](#02-specifications-and-sample-rates) · [Architecture](#03-rf-and-digital-architecture) · [Clock and GPS](#04-reference-clocks-and-gps-timing) · [Enclosure](#05-enclosure-and-installation)
 - [Wiring and installation](#06-panels-and-host-connections) · [YunSDR Studio](#07-yunsdr-studio-for-rf-testing) · [Capture and replay](#08-from-capture-to-replay)
-- [Airborne surveys](#09-airborne-spectrum-and-coverage-surveys) · [Multi-site TDOA](#10-multi-site-tdoa-geolocation)
-- [TX EVM](#11-5g-nr-modulation-quality) · [Power and flatness](#12-transmit-power-and-flatness) · [RX dynamic range](#13-receiver-input-and-dynamic-range) · [Phase noise](#14-phase-noise-and-receive-spectrum)
-- [Kit and resources](#15-package-contents-and-resources)
+- [TX EVM](#09-5g-nr-modulation-quality) · [Power and flatness](#10-transmit-power-and-flatness) · [RX dynamic range](#11-receiver-input-and-dynamic-range) · [Phase noise](#12-phase-noise-and-receive-spectrum)
+- [Kit and resources](#13-package-contents-and-resources)
+- **[Application Examples](#14-application-examples)** · [Airborne surveys](#airborne-spectrum-and-coverage-surveys) · [Multi-site TDOA](#multi-site-tdoa-geolocation)
 
 ## 02 Specifications and sample rates
 
@@ -30,7 +30,7 @@ Both transmitters share a local oscillator, as do both receivers. For an antenna
 | Processing | AMD Zynq-7100 (XC7Z100) with dual Arm Cortex-A9 cores at 800 MHz. |
 | TX settings | 0–41.95 dB attenuation in 0.05 dB steps. Starts at maximum attenuation with a 5.5 GHz TX center frequency. |
 | RX settings | 0–30 dB gain in 0.5 dB steps. Starts at minimum gain. |
-| RF performance | Published maximum TX power is 20 dBm. TX EVM is specified below 1.5% for a 100 MHz signal. See sample data on sections 11–14. |
+| RF performance | Published maximum TX power is 20 dBm. TX EVM is specified below 1.5% for a 100 MHz signal. See sample data on sections 9–12. |
 | Data ports | 40G QSFP+, 10G SFP+ and Gigabit Ethernet (RJ45). The FX125 host card uses PCIe Gen3 ×8. |
 | Control and I/O | USB 2.0 OTG, USB serial / JTAG, microSD and FPGA GPIO. |
 | Timing | Onboard GPS, reference input and output, trigger input and output. Connector placement varies by unit. |
@@ -196,59 +196,17 @@ Capture a common pilot on RX1 and RX2. Swap antennas and repeat. If the power di
 
 [IQXpert](https://www.yunsdr.com/resource-center/Y390/cj) · [MATLAB](https://www.yunsdr.com/resource-center/Y390/matlab) · [C / C++](https://www.yunsdr.com/resource-center/Y390/c)
 
-## 09 Airborne spectrum and coverage surveys
-
-How does received power change with altitude? In an authorized test area, a UAV can carry a Y390 receiver or a Y390 test transmitter. The latter lets several ground stations compare links along the same flight path.
-
-![Fig. 7   Two alternative air-to-ground test configurations.](assets/air-en.png)
-
-*Fig. 7   Two alternative air-to-ground test configurations.*
-
-### A　Map spectrum occupancy from the air
-
-Connect the airborne antenna to RX1. A second antenna can sample another polarization. Keep gain, rate and analysis bandwidth fixed. Log I/Q, time and position, merge altitude from the flight controller and compute spectra and occupancy above a fixed threshold per flight segment. Save short I/Q captures around peaks for review.
-
-### B　Compare coverage with an airborne source
-
-Transmit a known sequence at an authorized frequency. Ground receivers log correlation peaks and power. Match observations to flight position and attitude by time. Keep power and antenna orientation consistent on repeat passes to separate attitude effects from propagation loss.
-
-[AERPAW Dataset 12 · 3.3 GHz](https://aerpaw.org/dataset/uav-based-signal-data-collected-at-varying-altitudes-and-sampling-rates-for-wireless-communication-studies/)
-
-## 10 Multi-site TDOA geolocation
-
-Place Y390 receivers at three or more surveyed sites. Use PPS and UTC from the onboard GPS to time-tag samples of a common test signal. Forward overlapping I/Q windows to central software for time difference of arrival (TDOA) estimation.
-
-![Fig. 8   Three-site 2D concept. Dashed lines mark arrivals on illustrative waveforms.](assets/tdoa-en.png)
-
-*Fig. 8   Three-site 2D concept. Dashed lines mark arrivals on illustrative waveforms.*
-
-### From timing calibration to range differences
-
-Cross-correlate B and C separately against A. Subtract calibrated channel delays and multiply each time difference by propagation speed. Solve the resulting hyperbolic constraints using the site coordinates. Inspect peak quality and residuals. Geometry, multipath and bandwidth affect accuracy.
-
-![Fig. 9   Circular-array AOA application shown for map and station display only.](assets/aoa.png)
-
-*Fig. 9   Circular-array AOA application shown for map and station display only.*
-
-### Map display and estimation
-
-The dashed bearings in this screenshot come from angle of arrival (AOA). A TDOA application can reuse site and target markers and display delay constraints and residuals instead. A separate solver is required.
-
-> The illustration implies no Y390 accuracy rating or bundled solver. Verify timing, coordinates and fixed delays before acquisition.
-
-[ITU-R SM.2211-2](https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-SM.2211-2-2018-PDF-E.pdf) · [GPS / PPS API](https://www.yunsdr.com/resource-center/Y390/c)
-
-## 11 5G NR modulation quality
+## 09 5G NR modulation quality
 
 MATLAB controlled both transmitters. Each output was measured separately with an N9020B analyzer after adjusting attenuation at each frequency. The Rev. 1.3 report lists RMS error vector magnitude (EVM) at 16 frequencies. Both channels measured 0.91% at 3.5 GHz.
 
-![Fig. 10   Report Table 2. Lines join measured points. Some values overlap.](assets/evm.png)
+![Fig. 7   Report Table 2. Lines join measured points. Some values overlap.](assets/evm.png)
 
-*Fig. 10   Report Table 2. Lines join measured points. Some values overlap.*
+*Fig. 7   Report Table 2. Lines join measured points. Some values overlap.*
 
-![Fig. 11   TX1 at the 2 GHz setting. The analyzer shows a 2.001 GHz reference and 1.45% RMS EVM.](assets/nr.jpg)
+![Fig. 8   TX1 at the 2 GHz setting. The analyzer shows a 2.001 GHz reference and 1.45% RMS EVM.](assets/nr.jpg)
 
-*Fig. 11   TX1 at the 2 GHz setting. The analyzer shows a 2.001 GHz reference and 1.45% RMS EVM.*
+*Fig. 8   TX1 at the 2 GHz setting. The analyzer shows a 2.001 GHz reference and 1.45% RMS EVM.*
 
 | GHz | TX1 (%) | TX2 (%) |
 | --- | --- | --- |
@@ -260,15 +218,15 @@ MATLAB controlled both transmitters. Each output was measured separately with an
 | 5.8 | 1.43 | 1.44 |
 | 6 | 1.27 | 1.24 |
 
-> A separate test note flags NR and flatness at 1.5 GHz. The data are retained for retest. The analyzer also requests noise-floor characterization. Sections 11–14 describe sample measurements only. They do not establish production limits.
+> A separate test note flags NR and flatness at 1.5 GHz. The data are retained for retest. The analyzer also requests noise-floor characterization. Sections 9–12 describe sample measurements only. They do not establish production limits.
 
-## 12 Transmit power and flatness
+## 10 Transmit power and flatness
 
 The single-tone test varied TX attenuation while measuring output power. At 1 GHz the two channels delivered 21.28 and 21.61 dBm. At 6 GHz they delivered 17.07 and 16.69 dBm. Use power measured at the intended frequency and waveform for link budgeting.
 
-![Fig. 12   Single-tone output from Table 4. Both channels use the listed attenuation settings.](assets/power.png)
+![Fig. 9   Single-tone output from Table 4. Both channels use the listed attenuation settings.](assets/power.png)
 
-*Fig. 12   Single-tone output from Table 4. Both channels use the listed attenuation settings.*
+*Fig. 9   Single-tone output from Table 4. Both channels use the listed attenuation settings.*
 
 | GHz | TX1 (dBm) | TX2 (dBm) | ATT (dB) |
 | --- | --- | --- | --- |
@@ -280,9 +238,9 @@ The single-tone test varied TX attenuation while measuring output power. At 1 GH
 | 4.5 | 21.17 | 21.09 | 0 |
 | 6 | 17.07 | 16.69 | 0 |
 
-![Fig. 13   Wideband test at the 1 GHz setting with a 200 MHz analyzer span.](assets/flat.jpg)
+![Fig. 10   Wideband test at the 1 GHz setting with a 200 MHz analyzer span.](assets/flat.jpg)
 
-*Fig. 13   Wideband test at the 1 GHz setting with a 200 MHz analyzer span.*
+*Fig. 10   Wideband test at the 1 GHz setting with a 200 MHz analyzer span.*
 
 ### Wideband ripple
 
@@ -290,13 +248,13 @@ Table 8 gives ±0.5 dB at 1 and 3.5 GHz and ±1.5 dB at 3 and 4 GHz. Allow extra
 
 > The catalog labels the curve P1dB. These are reported output readings. Compression fits were not independently verified. Values above the 20 dBm rating are sample observations.
 
-## 13 Receiver input and dynamic range
+## 11 Receiver input and dynamic range
 
 Vary the generator level to find the input at which the response departs from linearity by 1 dB. Reduce the level until the tone sits 5 dB above noise. The difference between these two input levels defines dynamic range in this test.
 
-![Fig. 14   Receiver input levels from Tables 14 and 15.](assets/rx.png)
+![Fig. 11   Receiver input levels from Tables 14 and 15.](assets/rx.png)
 
-*Fig. 14   Receiver input levels from Tables 14 and 15.*
+*Fig. 11   Receiver input levels from Tables 14 and 15.*
 
 | GHz | Input P1dB (dBm) | Small signal (dBm) | Range (dB) |
 | --- | --- | --- | --- |
@@ -317,21 +275,21 @@ At 5.5 GHz, the difference between −23.35 and −116.35 dBm is 93 dB, the larg
 
 > The report lacks the noise bandwidth and demodulation conditions needed for a BER sensitivity claim. Input P1dB does not specify the safe input limit.
 
-## 14 Phase noise and receive spectrum
+## 12 Phase noise and receive spectrum
 
 Phase noise depends on both carrier frequency and offset. At the 2 GHz setting, Table 6 gives −97.33 dBc/Hz at 10 kHz offset and −131.53 dBc/Hz at 1 MHz offset.
 
-![Fig. 15   TX phase noise at five offsets. Units follow the instrument display.](assets/phase.png)
+![Fig. 12   TX phase noise at five offsets. Units follow the instrument display.](assets/phase.png)
 
-*Fig. 15   TX phase noise at five offsets. Units follow the instrument display.*
+*Fig. 12   TX phase noise at five offsets. Units follow the instrument display.*
 
-![Fig. 16   Phase noise display. Table 6 matches Trace 2 at this setting.](assets/noise.jpg)
+![Fig. 13   Phase noise display. Table 6 matches Trace 2 at this setting.](assets/noise.jpg)
 
-*Fig. 16   Phase noise display. Table 6 matches Trace 2 at this setting.*
+*Fig. 13   Phase noise display. Table 6 matches Trace 2 at this setting.*
 
-![Fig. 17   Receive spectrum with a baseband tone near 4 MHz.](assets/rx.jpg)
+![Fig. 14   Receive spectrum with a baseband tone near 4 MHz.](assets/rx.jpg)
 
-*Fig. 17   Receive spectrum with a baseband tone near 4 MHz.*
+*Fig. 14   Receive spectrum with a baseband tone near 4 MHz.*
 
 ### Receive tone analysis
 
@@ -339,11 +297,11 @@ The receiver test used a 4 MHz baseband tone and a gain code of 60. At the 2 GHz
 
 > Source material includes the Y390 Rev. 1.3 test report dated 26 June 2023 and its supporting captures. Some screens date from 2022. Use of one common unit is unconfirmed. Blank fields in the [CSV data](Y390_RF_Rev13.csv) indicate unreported values.
 
-## 15 Package contents and resources
+## 13 Package contents and resources
 
-![Fig. 18   Manufacturer kit photo. Match items by name.](assets/kit.jpg)
+![Fig. 15   Manufacturer kit photo. Match items by name.](assets/kit.jpg)
 
-*Fig. 18   Manufacturer kit photo. Match items by name.*
+*Fig. 15   Manufacturer kit photo. Match items by name.*
 
 ### Host-mode kit
 
@@ -367,3 +325,46 @@ Confirm the GPS antenna, RF attenuators and host PC separately. They are absent 
 ### Online resources
 
 [Specifications](https://www.yunsdr.com/resource-center/Y390/specification) · [Quick start](https://www.yunsdr.com/resource-center/Y390/quick-start) · [C API](https://www.yunsdr.com/resource-center/Y390/c) · [MATLAB](https://www.yunsdr.com/resource-center/Y390/matlab) · [IQXpert](https://www.yunsdr.com/resource-center/Y390/cj)
+## 14 Application Examples
+
+### Airborne spectrum and coverage surveys
+
+How does received power change with altitude? In an authorized test area, a UAV can carry a Y390 receiver or a Y390 test transmitter. The latter lets several ground stations compare links along the same flight path.
+
+![Fig. 16   Two alternative air-to-ground test configurations.](assets/air-en.png)
+
+*Fig. 16   Two alternative air-to-ground test configurations.*
+
+#### A　Map spectrum occupancy from the air
+
+Connect the airborne antenna to RX1. A second antenna can sample another polarization. Keep gain, rate and analysis bandwidth fixed. Log I/Q, time and position, merge altitude from the flight controller and compute spectra and occupancy above a fixed threshold per flight segment. Save short I/Q captures around peaks for review.
+
+#### B　Compare coverage with an airborne source
+
+Transmit a known sequence at an authorized frequency. Ground receivers log correlation peaks and power. Match observations to flight position and attitude by time. Keep power and antenna orientation consistent on repeat passes to separate attitude effects from propagation loss.
+
+[AERPAW Dataset 12 · 3.3 GHz](https://aerpaw.org/dataset/uav-based-signal-data-collected-at-varying-altitudes-and-sampling-rates-for-wireless-communication-studies/)
+
+### Multi-site TDOA geolocation
+
+Place Y390 receivers at three or more surveyed sites. Use PPS and UTC from the onboard GPS to time-tag samples of a common test signal. Forward overlapping I/Q windows to central software for time difference of arrival (TDOA) estimation.
+
+![Fig. 17   Three-site 2D concept. Dashed lines mark arrivals on illustrative waveforms.](assets/tdoa-en.png)
+
+*Fig. 17   Three-site 2D concept. Dashed lines mark arrivals on illustrative waveforms.*
+
+#### From timing calibration to range differences
+
+Cross-correlate B and C separately against A. Subtract calibrated channel delays and multiply each time difference by propagation speed. Solve the resulting hyperbolic constraints using the site coordinates. Inspect peak quality and residuals. Geometry, multipath and bandwidth affect accuracy.
+
+![Fig. 18   Circular-array AOA application shown for map and station display only.](assets/aoa.png)
+
+*Fig. 18   Circular-array AOA application shown for map and station display only.*
+
+#### Map display and estimation
+
+The dashed bearings in this screenshot come from angle of arrival (AOA). A TDOA application can reuse site and target markers and display delay constraints and residuals instead. A separate solver is required.
+
+> The illustration implies no Y390 accuracy rating or bundled solver. Verify timing, coordinates and fixed delays before acquisition.
+
+[ITU-R SM.2211-2](https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-SM.2211-2-2018-PDF-E.pdf) · [GPS / PPS API](https://www.yunsdr.com/resource-center/Y390/c)
