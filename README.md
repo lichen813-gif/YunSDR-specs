@@ -20,6 +20,10 @@
 - [FX900 Heterogeneous Accelerator Card (English)](docs/fx900/FX900_Product_Description_EN.md)
 - [Watch FX900 on YouTube (English)](https://www.youtube.com/watch?v=1oVafZNStzk) · 03:11 · [Chapters](docs/fx900/README.md)
 
+## 应用专题 / Application Spotlights
+
+- [Y790S 八通道圆阵测向与多站定位 / Y790S Circular Array Direction Finding and Multi-Station Localization](docs/y790s/circular-array/README.md)
+
 ## 软件与开发工具 / Software and SDK
 
 - [libyunsdr 软件开发文档 / SDK & C API Guide](https://github.com/lichen813-gif/libyunsdr-docs)

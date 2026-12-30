@@ -331,3 +331,7 @@ Divide the ADC converter sample rate by the effective RX decimation factor to ob
 | 320 | 12.50 | 12.29 | 10.00 | 9.38 | 9.00 | 8.44 |
 | 384 | 10.42 | 10.24 | 8.33 | 7.81 | 7.50 | 7.03 |
 | 640 | 6.25 | 6.14 | 5.00 | 4.69 | 4.50 | 4.22 |
+
+## Application Examples
+
+- [Y790S Circular Array Direction Finding and Multi-Station Localization](circular-array/README.md)
