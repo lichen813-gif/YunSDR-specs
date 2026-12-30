@@ -9,7 +9,7 @@ The Y390 is a dual-channel software-defined radio with a 75 MHz to 6 GHz tuning 
 | 中文 | [Y390 产品介绍](Y390_Product_Description_CN.md) | [中文版 PDF](Y390_Product_Description_CN.pdf) |
 | English | [Y390 Product Guide](Y390_Product_Description_EN.md) | [English PDF](Y390_Product_Description_EN.pdf) |
 
-[英文介绍视频 / Product Video (English)](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/y390/video/YunSDR_Y390_Product_Overview_EN.mp4) · MP4 · 1080p · 02:41
+[英文介绍视频 / Watch on YouTube (English)](https://www.youtube.com/watch?v=QI48Z5fxQB8) · 1080p · 02:42
 
 [主机接线与 FX125 安装](Y390_Product_Description_CN.md#06-面板接口与主机接线) · [Host wiring and FX125 installation](Y390_Product_Description_EN.md#06-panels-and-host-connections)
 

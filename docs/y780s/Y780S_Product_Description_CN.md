@@ -1,6 +1,6 @@
 # YunSDR Y780S 产品介绍
 
-[产品资料首页](../../README.md) · [English](Y780S_Product_Description_EN.md) · [中文版 PDF（14 页）](YunSDR_Y780S_Product_Guide_CN.pdf) · [英文介绍视频（MP4，03:09）](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/y780s/video/YunSDR_Y780S_Product_Introduction_EN.mp4)
+[产品资料首页](../../README.md) · [English](Y780S_Product_Description_EN.md) · [中文版 PDF（14 页）](YunSDR_Y780S_Product_Guide_CN.pdf) · [英文介绍视频（YouTube，03:10）](https://www.youtube.com/watch?v=ObSMFavFtWg)
 
 Y780S 是一款八发八收软件无线电平台，调谐范围为 **75 MHz 至 6 GHz**，信号带宽为 **200 MHz**。两片 ADRV9026 与 XCZU19EG 协同工作，可在工作站上采集多通道 I/Q、回放波形和验证阵列算法，也可在板端实现实时基带处理。
 
@@ -60,6 +60,8 @@ LMK04828 可锁定至板载 **19.2 MHz** 参考或外部 CLK IN。PLL1 调谐 **
 在 245.76 MS/s 配置下，两片 ADRV9026 各接收一组 245.76 MHz 器件时钟和 SYSREF。XCZU19EG 接收高速收发器参考时钟与 SYSREF，单独处理 GPS 1 PPS 和外部触发。多机共用参考与触发时，锁定后还需检查样点对齐，并校准通道幅相差。
 
 ## 6. 二次开发
+
+[YunSDR Studio 0.16.24 操作演示（中文讲解，中英字幕）](https://www.youtube.com/watch?v=WINtKmoUqNg) · [libyunsdr SDK 英文介绍（中英字幕）](https://www.youtube.com/watch?v=L3sH3_99jZ8)
 
 **YunSDR Studio** 可设置并读回中心频率、采样率和增益。先加载已知波形，采集多通道 I/Q，逐路查看频谱和时域波形。保存原始样点与采集参数后，可回放同一数据块，与 MATLAB 或 Python 的结果比对。
 

@@ -1,5 +1,7 @@
 # IQX8400 产品说明
 
+[产品资料首页](../../README.md) · [English](IQX8400_Product_Description_EN.md) · [英文介绍视频（YouTube，02:38）](https://www.youtube.com/watch?v=QpwVjgXJ-tg)
+
 适用硬件：IQX8400 Rev1.1。资料核对日期：2026 年 11 月 19 日。
 
 IQX8400 是一款全高 PCIe 软件无线电板卡，采用 AMD Zynq UltraScale+ RFSoC XCZU47DR，提供四路发射和四路接收，用于宽带 I/Q 采集、波形回放和 FPGA 信号处理。配合主机可搭建多通道射频测试平台。板卡配置、安装条件和射频性能见下文。

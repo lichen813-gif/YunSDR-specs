@@ -1,6 +1,6 @@
 # YunSDR Y780S Product Description
 
-[Documentation home](../../README.md) · [中文版](Y780S_Product_Description_CN.md) · [English PDF (14 pages)](YunSDR_Y780S_Product_Guide_EN.pdf) · [English video (MP4, 03:09)](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/y780s/video/YunSDR_Y780S_Product_Introduction_EN.mp4)
+[Documentation home](../../README.md) · [中文版](Y780S_Product_Description_CN.md) · [English PDF (14 pages)](YunSDR_Y780S_Product_Guide_EN.pdf) · [Watch on YouTube (English, 03:10)](https://www.youtube.com/watch?v=ObSMFavFtWg)
 
 The Y780S is an eight-transmit, eight-receive software-defined radio with a **75 MHz to 6 GHz** tuning range and **200 MHz** signal bandwidth. Two ADRV9026 transceivers and an XCZU19EG support multichannel I/Q capture, waveform playback and array processing. Run experiments on a workstation or implement real-time baseband processing on the radio.
 
@@ -60,6 +60,8 @@ The LMK04828 locks to the onboard **19.2 MHz** reference or external CLK IN. PLL
 In the 245.76 MS/s configuration, each ADRV9026 receives a 245.76 MHz device clock and SYSREF. The XCZU19EG receives transceiver reference clocks and SYSREF and handles GPS 1 PPS and external triggers separately. When radios share a reference and trigger, verify sample alignment after lock and calibrate interchannel amplitude and phase offsets.
 
 ## 6. Software and FPGA development
+
+[YunSDR Studio 0.16.24 walkthrough (Mandarin with English subtitles)](https://www.youtube.com/watch?v=WINtKmoUqNg) · [libyunsdr SDK overview (English with English and Chinese subtitles)](https://www.youtube.com/watch?v=L3sH3_99jZ8)
 
 **YunSDR Studio** lets you set and read back center frequency, sample rate and gain. Load a known waveform, capture multichannel I/Q and inspect each spectrum and time trace. Save the raw samples and settings to replay the same data and compare results with MATLAB or Python.
 

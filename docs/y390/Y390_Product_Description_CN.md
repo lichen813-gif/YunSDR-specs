@@ -1,6 +1,6 @@
 # YunSDR Y390 产品介绍
 
-V1.4 · [产品资料首页](../../README.md) · [English](Y390_Product_Description_EN.md) · [中文版 PDF](Y390_Product_Description_CN.pdf) · [英文介绍视频（MP4，02:41）](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/y390/video/YunSDR_Y390_Product_Overview_EN.mp4) · [射频测试数据（CSV）](Y390_RF_Rev13.csv)
+V1.4 · [产品资料首页](../../README.md) · [English](Y390_Product_Description_EN.md) · [中文版 PDF](Y390_Product_Description_CN.pdf) · [英文介绍视频（YouTube，02:42）](https://www.youtube.com/watch?v=QI48Z5fxQB8) · [射频测试数据（CSV）](Y390_RF_Rev13.csv)
 
 ## 01 双通道软件无线电
 
@@ -143,6 +143,8 @@ V1.4 · [产品资料首页](../../README.md) · [English](Y390_Product_Descript
 [系统与驱动安装](https://www.yunsdr.com/resource-center/Y390/quick-start)
 
 ## 07 YunSDR Studio 收发与分析
+
+[YunSDR Studio 0.16.24 操作演示（中文讲解，中英字幕）](https://www.youtube.com/watch?v=WINtKmoUqNg)
 
 　　YunSDR Studio 是面向 Windows 的软件无线电工作台。用它配置 Y390 的收发参数、生成测试波形、采集双通道 I/Q，再对同一段记录做频谱分析和解调。
 
@@ -323,6 +325,8 @@ V1.4 · [产品资料首页](../../README.md) · [English](Y390_Product_Descript
 | SMA 直通电缆 | SMA–SMA | 2 |
 
 ### 在线开发资源
+
+[libyunsdr SDK 英文介绍（中英字幕）](https://www.youtube.com/watch?v=L3sH3_99jZ8)
 
 [规格与配件](https://www.yunsdr.com/resource-center/Y390/specification) · [快速开始](https://www.yunsdr.com/resource-center/Y390/quick-start) · [C API](https://www.yunsdr.com/resource-center/Y390/c) · [MATLAB](https://www.yunsdr.com/resource-center/Y390/matlab) · [IQXpert](https://www.yunsdr.com/resource-center/Y390/cj)
 ## 14 应用案例

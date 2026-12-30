@@ -1,6 +1,6 @@
 # YunSDR Y390 Product Guide
 
-V1.4 · [All products](../../README.md) · [中文](Y390_Product_Description_CN.md) · [English PDF](Y390_Product_Description_EN.pdf) · [English video (MP4, 02:41)](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/y390/video/YunSDR_Y390_Product_Overview_EN.mp4) · [RF measurements (CSV)](Y390_RF_Rev13.csv)
+V1.4 · [All products](../../README.md) · [中文](Y390_Product_Description_CN.md) · [English PDF](Y390_Product_Description_EN.pdf) · [Watch on YouTube (English, 02:42)](https://www.youtube.com/watch?v=QI48Z5fxQB8) · [RF measurements (CSV)](Y390_RF_Rev13.csv)
 
 ## 01 Dual-channel software-defined radio
 
@@ -143,6 +143,8 @@ Rear panel — 12 V DC and microSD boot card. Front RF ports, left to right — 
 [System and driver setup](https://www.yunsdr.com/resource-center/Y390/quick-start)
 
 ## 07 YunSDR Studio for RF testing
+
+[YunSDR Studio 0.16.24 walkthrough (Mandarin with English subtitles)](https://www.youtube.com/watch?v=WINtKmoUqNg)
 
 YunSDR Studio is a Windows application for configuring the Y390, generating test waveforms and capturing two channels of I/Q. Use the same recording for spectrum analysis and demodulation.
 
@@ -323,6 +325,8 @@ Confirm the GPS antenna, RF attenuators and host PC separately. They are absent 
 | SMA cable | SMA–SMA | 2 |
 
 ### Online resources
+
+[libyunsdr SDK overview (English with English and Chinese subtitles)](https://www.youtube.com/watch?v=L3sH3_99jZ8)
 
 [Specifications](https://www.yunsdr.com/resource-center/Y390/specification) · [Quick start](https://www.yunsdr.com/resource-center/Y390/quick-start) · [C API](https://www.yunsdr.com/resource-center/Y390/c) · [MATLAB](https://www.yunsdr.com/resource-center/Y390/matlab) · [IQXpert](https://www.yunsdr.com/resource-center/Y390/cj)
 ## 14 Application Examples

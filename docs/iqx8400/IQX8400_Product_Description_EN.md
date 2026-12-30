@@ -1,5 +1,7 @@
 # IQX8400 Product Description
 
+[Documentation home](../../README.md) · [中文版](IQX8400_Product_Description_CN.md) · [Watch on YouTube (English, 02:38)](https://www.youtube.com/watch?v=QpwVjgXJ-tg)
+
 Applies to IQX8400 Rev1.1. Specifications reviewed on November 19, 2026.
 
 The IQX8400 is a full-height PCIe software-defined radio (SDR) board based on the AMD Zynq UltraScale+ RFSoC XCZU47DR. It provides four transmit channels and four receive channels for wideband I/Q capture, waveform playback, and FPGA-based signal processing. The board connects to a host computer to form a multichannel RF test platform.
