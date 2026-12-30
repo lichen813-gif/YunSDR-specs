@@ -1,6 +1,6 @@
 # FX900 Heterogeneous Accelerator Card
 
-[Documentation home](../../README.md) · [English PDF (8 pages)](FX900_Product_Description_EN.pdf) · [English video (MP4, 03:11)](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/fx900/video/FX900_Introduction_EN.mp4)
+[Documentation home](../../README.md) · [English PDF (8 pages)](FX900_Product_Description_EN.pdf) · [Watch on YouTube (English, 03:11)](https://www.youtube.com/watch?v=1oVafZNStzk)
 
 The FX900 is a general-purpose PCIe accelerator card based on the AMD Versal AI Core VC1902. It combines Arm processors, programmable logic and 400 AI Engine tiles on a single chip. Developers can divide work among these resources for image recognition, equipment monitoring, scientific computing and multichannel signal processing.
 
@@ -99,7 +99,7 @@ Each model or algorithm requires adaptation and validation on the FX900. Simulat
 
 ### Locating parts on a conveyor
 
-*English video · 00:24*
+[Watch on YouTube at 00:24](https://www.youtube.com/watch?v=1oVafZNStzk&t=24s)
 
 A sorting line carries nuts and washers. For each part, an object detector returns a class, a confidence score and a bounding box. The host counts the parts and sends their coordinates to the sorter.
 
@@ -111,7 +111,7 @@ AMD published YOLOv5 inference benchmarks for the VCK190. For an FX900 prototype
 
 ### How text and images become matrices
 
-*English video · 00:39*
+[Watch on YouTube at 00:39](https://www.youtube.com/watch?v=1oVafZNStzk&t=39s)
 
 The CAT team accelerated BERT-Base and ViT-Base on the VCK5000. To test a port, fix the input shape and precision, then compare intermediate matrices from one attention layer with a software reference.
 
@@ -121,7 +121,7 @@ The CAT team accelerated BERT-Base and ViT-Base on the VCK5000. To test a port, 
 
 ### From bounding boxes to 3D segmentation
 
-*English video · 00:53*
+[Watch on YouTube at 00:53](https://www.youtube.com/watch?v=1oVafZNStzk&t=53s)
 
 In medical imaging research, a segmentation model labels individual voxels. AMD’s VCK190 benchmarks include 3D U-Net. Use synthetic volumes to check that regions remain continuous across tile boundaries.
 
@@ -129,7 +129,7 @@ In medical imaging research, a segmentation model labels individual voxels. AMD�
 
 ### Finding similar operating conditions
 
-*English video · 01:03*
+[Watch on YouTube at 01:03](https://www.youtube.com/watch?v=1oVafZNStzk&t=63s)
 
 Normalize temperature and vibration amplitude, then use K-means to group similar readings. Select a few representative samples from each cluster and compare them with the equipment logs.
 
@@ -141,7 +141,7 @@ Start with three centers. Assign each point to its nearest center, then recomput
 
 ### Processing a million records in batches
 
-*English video · 01:28*
+[Watch on YouTube at 01:28](https://www.youtube.com/watch?v=1oVafZNStzk&t=88s)
 
 Researchers at Politecnico di Milano used programmable logic to move data and AI Engines to run vectorized K-means on the VCK5000. On the FX900, the host could transfer the next batch while the card processes the current one.
 
@@ -157,7 +157,7 @@ Use the same centers for every batch in an iteration. Combine feature sums and c
 
 ### How neighboring cells shape a weather forecast
 
-*English video · 01:38*
+[Watch on YouTube at 01:38](https://www.youtube.com/watch?v=1oVafZNStzk&t=98s)
 
 Atmospheric advection models use nearby cells to calculate each new grid value. A VCK5000 study found that moving data between programmable logic and AI Engines affected overall speedup. Compare numerical error and time per step when deciding how to divide the work.
 
@@ -167,7 +167,7 @@ Atmospheric advection models use nearby cells to calculate each new grid value. 
 
 ### Lossless compression of hyperspectral images
 
-*English video · 01:53*
+[Watch on YouTube at 01:53](https://www.youtube.com/watch?v=1oVafZNStzk&t=113s)
 
 The same field can appear brighter in one spectral band than in another. Researchers tested CCSDS 121 and 123 on the VCK190. CCSDS 123 handles multispectral and hyperspectral images. In lossless mode, compare every decoded pixel with the original, then check file size and processing speed.
 
@@ -177,7 +177,7 @@ The same field can appear brighter in one spectral band than in another. Researc
 
 ### Selecting events from a detector stream
 
-*English video · 02:02*
+[Watch on YouTube at 02:02](https://www.youtube.com/watch?v=1oVafZNStzk&t=122s)
 
 A VCK190 demonstrator for the Belle II experiment used a dynamic graph neural network to select events. To evaluate a similar design, replay labeled events, examine which ones the model retains and measure the longest decision time.
 
@@ -189,7 +189,7 @@ A VCK190 demonstrator for the Belle II experiment used a dynamic graph neural ne
 
 ### Steering an antenna array
 
-*English video · 02:12*
+[Watch on YouTube at 02:12](https://www.youtube.com/watch?v=1oVafZNStzk&t=132s)
 
 Multiply each channel by a complex weight and add the results to strengthen the response in one direction. AMD’s VCK190 beamforming tutorial arranges the weights in matrices, uses AI Engines for uplink and downlink processing and checks the output against reference data.
 
@@ -199,7 +199,7 @@ Multiply each channel by a complex weight and add the results to strengthen the 
 
 ### Finding four tones in a wideband signal
 
-*English video · 02:22*
+[Watch on YouTube at 02:22](https://www.youtube.com/watch?v=1oVafZNStzk&t=142s)
 
 The AMD and Fidus Sandpiper project implements a polyphase channelizer and space-time adaptive processing on the VCK190. Use four test tones to check which subband receives each peak, then compare output levels and leakage into adjacent bands.
 
