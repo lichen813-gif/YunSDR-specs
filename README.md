@@ -2,6 +2,7 @@
 
 - [IQX8400 产品说明（中文）](docs/iqx8400/IQX8400_Product_Description_CN.md)
 - [IQX8400 Product Description (English)](docs/iqx8400/IQX8400_Product_Description_EN.md)
+- [IQX8400 英文介绍视频 / IQX8400 Product Video (English)](https://raw.githubusercontent.com/lichen813-gif/YunSDR-specs/main/docs/iqx8400/video/YunSDR_IQX8400_Product_Introduction_EN.mp4) · MP4 · 02:38
 - [IQX7800 产品说明（中文）](docs/iqx7800/IQX7800_Product_Description_CN.md)
 - [IQX7800 Product Description (English)](docs/iqx7800/IQX7800_Product_Description_EN.md)
 - [Y790S 产品介绍（中文）](docs/y790s/Y790S_Product_Description_CN.md)
