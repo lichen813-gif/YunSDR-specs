@@ -6,4 +6,6 @@
 - [IQX7800 Product Description (English)](docs/iqx7800/IQX7800_Product_Description_EN.md)
 - [Y790S 产品介绍（中文）](docs/y790s/Y790S_Product_Description_CN.md)
 - [Y790S Product Description (English)](docs/y790s/Y790S_Product_Description_EN.md)
+- [Y390 产品介绍（中文）](docs/y390/Y390_Product_Description_CN.md)
+- [Y390 Product Description (English)](docs/y390/Y390_Product_Description_EN.md)
 - [libyunsdr 软件开发文档 / SDK & C API Guide](https://github.com/lichen813-gif/libyunsdr-docs)
