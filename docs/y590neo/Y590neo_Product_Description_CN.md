@@ -1,6 +1,6 @@
 # YunSDR Y590neo 产品介绍
 
-V1.4 · [PDF](Y590neo_Product_Description_CN.pdf) · [射频测试数据 CSV](Y590neo_RF.csv) · [English](Y590neo_Product_Description_EN.md)
+V1.5 · [PDF](Y590neo_Product_Description_CN.pdf) · [射频测试数据 CSV](Y590neo_RF.csv) · [English](Y590neo_Product_Description_EN.md)
 
 ## 01 四通道软件无线电
 
@@ -8,9 +8,9 @@ V1.4 · [PDF](Y590neo_Product_Description_CN.pdf) · [射频测试数据 CSV](Y5
 
 &#12288;&#12288;单通道信号带宽为 200 MHz。Zynq 可在板端处理信号，也可通过 40G 链路和 FX125 将 I/Q 数据送至主机。内置 GPS 为多站采集提供秒脉冲和授时信息。
 
-![图 1　Y590neo 整机与前面板射频接口。](assets/hero.png)
+![图 1　Y590neo 整机渲染图。机箱与面板按 REV23 总装绘制，配色和连接器外观供参考。](assets/hero.png)
 
-*图 1　Y590neo 整机与前面板射频接口。*
+*图 1　Y590neo 整机渲染图。机箱与面板按 REV23 总装绘制，配色和连接器外观供参考。*
 
 - **75 MHz – 6 GHz** · 收发调谐范围
 - **200 MHz** · 信号带宽
@@ -108,9 +108,9 @@ V1.4 · [PDF](Y590neo_Product_Description_CN.pdf) · [射频测试数据 CSV](Y5
 
 ## 05 前后面板与端口识别
 
-![图 4　前面板实物，按图中从左至右的顺序核对通道号。](assets/front.png)
+![图 4　REV23 前面板渲染图。按端口上方标识核对通道号。](assets/front.png)
 
-*图 4　前面板实物，按图中从左至右的顺序核对通道号。*
+*图 4　REV23 前面板渲染图。按端口上方标识核对通道号。*
 
 | 位置 | 丝印与用途 |
 | --- | --- |
@@ -119,9 +119,9 @@ V1.4 · [PDF](Y590neo_Product_Description_CN.pdf) · [射频测试数据 CSV](Y5
 | 下排射频口 | TX4、RX4、RX3、TX3、TX2、RX2、RX1、TX1。TX 接发射链路，RX 接接收链路。 |
 | 右侧 | D1～D4 状态灯、GPIO 接口及电源开关。 |
 
-![图 5　后面板实物。连接 FX125 时使用左侧两个光口中较宽的一个。](assets/back.png)
+![图 5　REV23 后面板渲染图。连接 FX125 时使用左侧两个光口中较宽的一个。](assets/back.png)
 
-*图 5　后面板实物。连接 FX125 时使用左侧两个光口中较宽的一个。*
+*图 5　REV23 后面板渲染图。连接 FX125 时使用左侧两个光口中较宽的一个。*
 
 | 丝印 | 连接对象与用途 |
 | --- | --- |
@@ -368,9 +368,9 @@ V1.4 · [PDF](Y590neo_Product_Description_CN.pdf) · [射频测试数据 CSV](Y5
 
 ## 15 装箱清单与开发资料
 
-![图 20　官网配件图，按品名核对清单。](assets/kit.jpg)
+![图 20　Y590neo 机箱后视渲染图（REV23）。](assets/rear.png)
 
-*图 20　官网配件图，按品名核对清单。*
+*图 20　Y590neo 机箱后视渲染图（REV23）。*
 
 ### 主机模式套件
 

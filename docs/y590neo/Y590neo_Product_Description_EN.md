@@ -1,6 +1,6 @@
 # YunSDR Y590neo Product Guide
 
-V1.4 · [PDF](Y590neo_Product_Description_EN.pdf) · [RF measurements CSV](Y590neo_RF.csv) · [中文](Y590neo_Product_Description_CN.md)
+V1.5 · [PDF](Y590neo_Product_Description_EN.pdf) · [RF measurements CSV](Y590neo_RF.csv) · [中文](Y590neo_Product_Description_CN.md)
 
 ## 01 Four-channel software-defined radio
 
@@ -8,9 +8,9 @@ The Y590neo integrates a four-channel RF front end with separate TX and RX ports
 
 Each channel supports 200 MHz of signal bandwidth. Process data on the Zynq or stream I/Q to a host over a 40G link via the FX125. Onboard GPS supplies time and a 1 PPS signal to align captures across sites.
 
-![Fig. 1   Y590neo with front-panel RF connectors.](assets/hero.png)
+![Fig. 1   Y590neo render based on the REV23 enclosure. Finish and connectors are illustrative.](assets/hero.png)
 
-*Fig. 1   Y590neo with front-panel RF connectors.*
+*Fig. 1   Y590neo render based on the REV23 enclosure. Finish and connectors are illustrative.*
 
 - **75 MHz – 6 GHz** · RF tuning range
 - **200 MHz** · Signal bandwidth
@@ -108,9 +108,9 @@ Connect a GPS antenna, check the fix and select the onboard GPS 1 PPS. Log the t
 
 ## 05 Front and rear panel connections
 
-![Fig. 4   Front panel. Read the channel labels from left to right.](assets/front.png)
+![Fig. 4   REV23 front panel render. Read the markings above each port.](assets/front.png)
 
-*Fig. 4   Front panel. Read the channel labels from left to right.*
+*Fig. 4   REV23 front panel render. Read the markings above each port.*
 
 | Position | Labels and function |
 | --- | --- |
@@ -119,9 +119,9 @@ Connect a GPS antenna, check the fix and select the onboard GPS 1 PPS. Log the t
 | Lower RF row | TX4, RX4, RX3, TX3, TX2, RX2, RX1, TX1. Use TX for transmit paths and RX for receive paths. |
 | Right | D1–D4 indicators, GPIO connector and power switch. |
 
-![Fig. 5   Rear panel. Use the wider of the two optical ports for the FX125.](assets/back.png)
+![Fig. 5   REV23 rear panel render. Use the wider of the two optical ports for the FX125.](assets/back.png)
 
-*Fig. 5   Rear panel. Use the wider of the two optical ports for the FX125.*
+*Fig. 5   REV23 rear panel render. Use the wider of the two optical ports for the FX125.*
 
 | Label | Connection |
 | --- | --- |
@@ -368,9 +368,9 @@ A tone offset by 4 MHz reveals the fundamental, image and spurs. At 2 GHz, Table
 
 ## 15 Package contents and resources
 
-![Fig. 20   Manufacturer kit photo. Match the items by name.](assets/kit.jpg)
+![Fig. 20   Y590neo rear perspective render (REV23).](assets/rear.png)
 
-*Fig. 20   Manufacturer kit photo. Match the items by name.*
+*Fig. 20   Y590neo rear perspective render (REV23).*
 
 ### Host-mode kit
 
