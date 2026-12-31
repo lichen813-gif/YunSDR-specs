@@ -1,6 +1,6 @@
 # YunSDR Y590neo Product Guide
 
-V1.5 · [PDF](Y590neo_Product_Description_EN.pdf) · [RF measurements CSV](Y590neo_RF.csv) · [中文](Y590neo_Product_Description_CN.md)
+V1.5 · [PDF](Y590neo_Product_Description_EN.pdf) · [Watch on YouTube (English, 02:52)](https://www.youtube.com/watch?v=AyVa6SzmXEU) · [RF measurements CSV](Y590neo_RF.csv) · [中文](Y590neo_Product_Description_CN.md)
 
 ## 01 Four-channel software-defined radio
 

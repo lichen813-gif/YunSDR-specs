@@ -1,6 +1,6 @@
 # YunSDR Y590neo 产品介绍
 
-V1.5 · [PDF](Y590neo_Product_Description_CN.pdf) · [射频测试数据 CSV](Y590neo_RF.csv) · [English](Y590neo_Product_Description_EN.md)
+V1.5 · [PDF](Y590neo_Product_Description_CN.pdf) · [英文介绍视频（YouTube，02:52）](https://www.youtube.com/watch?v=AyVa6SzmXEU) · [射频测试数据 CSV](Y590neo_RF.csv) · [English](Y590neo_Product_Description_EN.md)
 
 ## 01 四通道软件无线电
 
